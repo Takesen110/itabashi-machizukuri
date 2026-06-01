@@ -1,0 +1,2084 @@
+[
+  {
+    "id": "document",
+    "name": "板橋区 基盤情報 ランドマーク",
+    "version": "1.0"
+  },
+  {
+    "id": "landmark_00",
+    "name": "板橋駅",
+    "description": "<h3>板橋駅</h3><p>路線: JR埼京線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.7197748,
+        35.7454959,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "板橋駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_01",
+    "name": "新板橋駅",
+    "description": "<h3>新板橋駅</h3><p>路線: 都営三田線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.7201652,
+        35.7488113,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "新板橋駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_02",
+    "name": "板橋区役所前駅",
+    "description": "<h3>板橋区役所前駅</h3><p>路線: 都営三田線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.7097176,
+        35.7515914,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "板橋区役所前駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_03",
+    "name": "板橋本町駅",
+    "description": "<h3>板橋本町駅</h3><p>路線: 都営三田線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.7055333,
+        35.7612601,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "板橋本町駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_04",
+    "name": "下板橋駅",
+    "description": "<h3>下板橋駅</h3><p>路線: 東武東上線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.7155,
+        35.7453,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "下板橋駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_05",
+    "name": "大山駅",
+    "description": "<h3>大山駅</h3><p>路線: 東武東上線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.7022837,
+        35.7485637,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "大山駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_06",
+    "name": "中板橋駅",
+    "description": "<h3>中板橋駅</h3><p>路線: 東武東上線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6954142,
+        35.7556019,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "中板橋駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_07",
+    "name": "小竹向原駅",
+    "description": "<h3>小竹向原駅</h3><p>路線: 東京メトロ</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6795208,
+        35.7433411,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "小竹向原駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_08",
+    "name": "上板橋駅",
+    "description": "<h3>上板橋駅</h3><p>路線: 東武東上線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6764216,
+        35.7635268,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "上板橋駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_09",
+    "name": "ときわ台駅",
+    "description": "<h3>ときわ台駅</h3><p>路線: 東武東上線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6895284,
+        35.7587403,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "ときわ台駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_10",
+    "name": "東武練馬駅",
+    "description": "<h3>東武練馬駅</h3><p>路線: 東武東上線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6617156,
+        35.7686261,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "東武練馬駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_11",
+    "name": "地下鉄赤塚駅",
+    "description": "<h3>地下鉄赤塚駅</h3><p>路線: 東京メトロ</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6440227,
+        35.769976,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "地下鉄赤塚駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_12",
+    "name": "下赤塚駅",
+    "description": "<h3>下赤塚駅</h3><p>路線: 東武東上線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6450243,
+        35.7703154,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "下赤塚駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_13",
+    "name": "成増駅",
+    "description": "<h3>成増駅</h3><p>路線: 東武東上線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6329467,
+        35.7775982,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "成増駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_14",
+    "name": "地下鉄成増駅",
+    "description": "<h3>地下鉄成増駅</h3><p>路線: 東京メトロ</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6311902,
+        35.7766972,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "地下鉄成増駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_15",
+    "name": "西台駅",
+    "description": "<h3>西台駅</h3><p>路線: 都営三田線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6727974,
+        35.7870582,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "西台駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_16",
+    "name": "高島平駅",
+    "description": "<h3>高島平駅</h3><p>路線: 都営三田線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6595,
+        35.7893,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "高島平駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_17",
+    "name": "新高島平駅",
+    "description": "<h3>新高島平駅</h3><p>路線: 都営三田線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6542777,
+        35.7902275,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "新高島平駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_18",
+    "name": "西高島平駅",
+    "description": "<h3>西高島平駅</h3><p>路線: 都営三田線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6458828,
+        35.7918903,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "西高島平駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_19",
+    "name": "浮間舟渡駅",
+    "description": "<h3>浮間舟渡駅</h3><p>路線: JR埼京線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6914026,
+        35.7912024,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "浮間舟渡駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_20",
+    "name": "蓮根駅",
+    "description": "<h3>蓮根駅</h3><p>路線: 都営三田線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6790192,
+        35.7841976,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "蓮根駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_21",
+    "name": "本蓮沼駅",
+    "description": "<h3>本蓮沼駅</h3><p>路線: 都営三田線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.70247,
+        35.7685159,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "本蓮沼駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_22",
+    "name": "志村坂上駅",
+    "description": "<h3>志村坂上駅</h3><p>路線: 都営三田線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6953874,
+        35.7757692,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "志村坂上駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_23",
+    "name": "志村三丁目駅",
+    "description": "<h3>志村三丁目駅</h3><p>路線: 都営三田線</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6859774,
+        35.7775045,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2833%2C150%2C243%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E9%A7%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "志村三丁目駅",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          33,
+          150,
+          243,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_24",
+    "name": "板橋区役所",
+    "description": "<h3>板橋区役所</h3><p>種別: 行政</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.7094921,
+        35.7511525,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2876%2C175%2C80%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E5%8C%BA%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "板橋区役所",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          76,
+          175,
+          80,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_25",
+    "name": "東京都健康長寿医療センター",
+    "description": "<h3>東京都健康長寿医療センター</h3><p>種別: 医療</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.7020251,
+        35.7506529,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%28244%2C67%2C54%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E7%97%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "東京都健康長寿医療センター",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          244,
+          67,
+          54,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_26",
+    "name": "日本大学医学部附属板橋病院",
+    "description": "<h3>日本大学医学部附属板橋病院</h3><p>種別: 医療</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6911582,
+        35.7491772,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%28244%2C67%2C54%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E7%97%85%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "日本大学医学部附属板橋病院",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          244,
+          67,
+          54,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_27",
+    "name": "都立城北中央公園",
+    "description": "<h3>都立城北中央公園</h3><p>種別: 公園</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6739444,
+        35.7560136,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2856%2C142%2C60%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E5%9C%92%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "都立城北中央公園",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          56,
+          142,
+          60,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_28",
+    "name": "都立赤塚公園",
+    "description": "<h3>都立赤塚公園</h3><p>種別: 公園</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6570666,
+        35.7849121,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2856%2C142%2C60%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E5%9C%92%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "都立赤塚公園",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          56,
+          142,
+          60,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_29",
+    "name": "赤塚植物園",
+    "description": "<h3>赤塚植物園</h3><p>種別: 公園</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.6442119,
+        35.7805778,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%2856%2C142%2C60%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E5%9C%92%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "赤塚植物園",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          56,
+          142,
+          60,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  },
+  {
+    "id": "landmark_31",
+    "name": "板橋区立文化会館",
+    "description": "<h3>板橋区立文化会館</h3><p>種別: 文化施設</p>",
+    "position": {
+      "cartographicDegrees": [
+        139.704577,
+        35.749523,
+        30
+      ]
+    },
+    "billboard": {
+      "image": {
+        "uri": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2748%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27rgb%28156%2C39%2C176%29%27%20stroke%3D%27white%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2724%27%20y%3D%2732%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20fill%3D%27white%27%3E%E6%96%87%3C/text%3E%3C/svg%3E"
+      },
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "RELATIVE_TO_GROUND",
+      "scale": 1.0,
+      "disableDepthTestDistance": 100000000
+    },
+    "label": {
+      "text": "板橋区立文化会館",
+      "font": "13px sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "style": "FILL_AND_OUTLINE",
+      "outlineWidth": 2,
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          180
+        ]
+      },
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -52
+        ]
+      },
+      "heightReference": "RELATIVE_TO_GROUND",
+      "showBackground": true,
+      "backgroundColor": {
+        "rgba": [
+          156,
+          39,
+          176,
+          180
+        ]
+      },
+      "backgroundPadding": {
+        "cartesian2": [
+          8,
+          4
+        ]
+      },
+      "disableDepthTestDistance": 100000000
+    }
+  }
+]

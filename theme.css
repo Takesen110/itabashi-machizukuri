@@ -1,0 +1,12 @@
+:root {
+  --primary: #2E7D32;
+  --primary-light: #43A047;
+  --primary-dark: #1B5E20;
+  --accent: #66BB6A;
+  --accent-light: #A5D6A7;
+  --bg: #F5F8F5;
+  --card-bg: #ffffff;
+  --text: #263238;
+  --text-sub: #546E7A;
+  --border: #D7E4D7;
+}

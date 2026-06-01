@@ -1,0 +1,18 @@
+# Large source files (not needed for web)
+pdf/
+data/A002005212020DDSWC13119-JGD2011/
+*.shp
+*.shx
+*.dbf
+*.prj
+
+# Full-size images (thumbnails are committed)
+images/maps/*.png
+
+# Working files
+scripts/
+itabashi_landmarks.json
+verify_report_landmarks.html
+__pycache__/
+*.pyc
+.DS_Store
